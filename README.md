@@ -13,8 +13,8 @@
 ---
 ### 🎹 Sobre Mim
 
-- 🚚 Especialista em **Logística e Supply Chain**, com mais de 7 anos em multinacionais de energia, mineração, bebidas e automotivo (Vibra, Vale, Heineken e Ford).
-- 🏭 Foco em **transformação digital industrial**: S&OP/S&OE, automação de processos (RPA), Business Intelligence e integração de dados operacionais.
+- 🚚 Especialista em **Logística e Supply Chain**, com mais de 10 anos em multinacionais de energia, mineração, bebidas e automotivo (Vibra, Vale, Heineken e Ford).
+- 🏭 Foco em **transformação digital industrial**: Planejamento, Armazenagem, Distribuição, S&OP/S&OE, automação de processos (RPA), Business Intelligence e integração de dados operacionais.
 - 🐍 Nos projetos pessoais, uso **Python** para integrar **bancos SQL e APIs** a dashboards em **Power BI**.
 - 🧠 Estudando **IA aplicada à automação de processos**.
 - 🎹 Fora do trabalho: piano, partituras e harmonia musical.
