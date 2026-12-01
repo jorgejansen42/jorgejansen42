@@ -11,8 +11,24 @@
 </div>
 
 ---
-
 ### 🎹 Sobre Mim
-- 🔭 Desenvolvendo automações inteligentes e soluções práticas para seu negócio, na logística focado em melhoria de processos e bons resultados operacionais.
-- 🎼 Apaixonado por piano, partituras e harmonia musical.
-- 📫 Como me encontrar no linkedin: /jorgejansenpcd.
+
+- 🚚 Especialista em **Logística e Supply Chain**, com mais de 7 anos em multinacionais de energia, mineração, bebidas e automotivo (Vibra, Vale, Heineken e Ford).
+- 🏭 Foco em **transformação digital industrial**: S&OP/S&OE, automação de processos (RPA), Business Intelligence e integração de dados operacionais.
+- 🐍 Nos projetos pessoais, uso **Python** para integrar **bancos SQL e APIs** a dashboards em **Power BI**.
+- 🧠 Estudando **IA aplicada à automação de processos**.
+- 🎹 Fora do trabalho: piano, partituras e harmonia musical.
+
+### 🛠️ Stack
+
+| Área | Ferramentas |
+|---|---|
+| Dados e BI | Power BI (DAX/M), SQL Server, MySQL, Excel com Power Query |
+| Automação | Python, Automation Anywhere 360 (RPA), Power Automate |
+| Integração | APIs, SharePoint, SAP MM/PP |
+| Supply Chain | S&OP, S&OE, MRP, KPIs (OTIF, SLA, WMAPE) |
+
+### 📫 Contato
+
+- **LinkedIn:** [linkedin.com/in/jorgejansenpcd](https://www.linkedin.com/in/jorgejansenpcd/)
+- **Localização:** Salvador, BA, Brasil
