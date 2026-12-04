@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner-musical.svg" alt="Bem-vindo, Jansen" width="100%" />
+  <img src="./banner-musical.svg" alt="Bem-vindo, Jorge Jansen" width="100%" />
 </div>
 
 <br/>
